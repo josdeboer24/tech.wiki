@@ -21,7 +21,7 @@ Make an inventory of user search
 
 Werkt bij tinder hetzelfde voor alle combinaties tussen man en vrouw.
 
-interactions that match my job story:
+interactions:
 
     registering
 ![](https://www.datingappkiezen.nl/wp-content/uploads/2019/11/aanmelden-registreren-220x391.png)
@@ -29,4 +29,4 @@ interactions that match my job story:
     fill profile
    ![](https://cdn.businessinsider.nl/wp-content/uploads/2019/09/8489e9a9027edff4a6f79aa9f091e4c714f447be-800x533.jpg)
 
-    ......
+# Style guide:
