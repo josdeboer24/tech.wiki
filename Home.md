@@ -21,23 +21,12 @@ Make an inventory of user search
 
 Werkt bij tinder hetzelfde voor alle combinaties tussen man en vrouw.
 
-Make an inventory of user actions
+interactions that match my job story:
 
     registering
+![](https://www.datingappkiezen.nl/wp-content/uploads/2019/11/aanmelden-registreren-220x391.png)
+
     fill profile
-    searching
-    upgrade account (get extras)
-    sending messages
-    receiving messages
-    sending pictures
-    receiving pictures
-    chatting
-    facetime
+   ![](https://cdn.businessinsider.nl/wp-content/uploads/2019/09/8489e9a9027edff4a6f79aa9f091e4c714f447be-800x533.jpg)
 
-Make an inventory of playful user interactions
-
-    ranking
-    liking
-    poking
-    playing minigames
     ......
