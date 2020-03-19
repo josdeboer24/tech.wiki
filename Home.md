@@ -30,3 +30,4 @@ interactions:
    ![](https://cdn.businessinsider.nl/wp-content/uploads/2019/09/8489e9a9027edff4a6f79aa9f091e4c714f447be-800x533.jpg)
 
 # Style guide:
+![](https://raw.githubusercontent.com/josdeboer24/tech/master/public/styleguide_pt.png)
