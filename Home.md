@@ -29,5 +29,49 @@ interactions:
     fill profile
    ![](https://cdn.businessinsider.nl/wp-content/uploads/2019/09/8489e9a9027edff4a6f79aa9f091e4c714f447be-800x533.jpg)
 
+***
+
+
 # Style guide:
 ![](https://raw.githubusercontent.com/josdeboer24/tech/master/public/styleguide_pt.png)
+
+
+***
+
+# Eerste HTML
+`<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matchen</title>
+</head>
+<body>
+        <section>
+            <a href=""></a>
+        <h1>"Andere naam"</h1>
+        <p>"leeftijd"</p>
+        <img src="" alt="profielfoto">
+    </a>
+    </section>
+<fieldset>
+    <legend>"grap"</legend>
+    <label for="antwoordRaden"></label>
+    <input type="text" placeholder="Grap beantwoorden">
+<button type="submit">OK</button>
+<a href=""><p>antwoord laten zien</p></a>
+<p id="displayIsNone">"antwoord"</p>
+</fieldset>
+<nav>
+    <ul>
+        <li>
+            <a href="applaus.png"></a>
+        </li>
+        <li>
+            <a href="tomaat.png"></a>
+        </li>
+    </ul>
+</nav>
+</body>
+<script src="app.js"></script>
+</html>`
