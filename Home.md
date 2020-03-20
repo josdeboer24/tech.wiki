@@ -75,3 +75,11 @@ interactions:
 </body>
 <script src="app.js"></script>
 </html>`
+
+
+***
+# Opdracht in team:
+## inloggen/registreren
+
+Ik heb de opdracht gekregen om binnen mijn team (Joey Yzer en Pepijn Kok) het inloggen en registreren werkend te maken. Bij registreren moet er ook een profiel aangemaakt worden, zodat de nieuwe gebruiker meteen aan de slag kan met de app.
+Mijn plan is om zo veel mogelijk van deze functionaliteiten te realiseren met input forms, die data opsturen naar een database.
